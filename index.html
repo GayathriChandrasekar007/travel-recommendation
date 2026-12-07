@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust | Travel Recommendation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">✈ Wanderlust</a>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <form class="search-form" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Search beach, temple, country..." aria-label="Search recommendations">
+      <button type="submit">Search</button>
+      <button type="button" class="clear-btn" id="clearButton">Clear</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FIND YOUR NEXT ADVENTURE</p>
+        <h1>Explore the world.<br><span>Make memories.</span></h1>
+        <p class="hero-copy">Discover beautiful beaches, inspiring temples and unforgettable countries. Your next journey starts here.</p>
+        <a class="primary-link" href="#recommendations">Explore destinations</a>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">WELCOME TO WANDERLUST</p>
+      <h2>Your journey, your way</h2>
+      <p>Use the search bar above to find travel inspiration. Search for <strong>beach</strong>, <strong>temple</strong> or <strong>country</strong> to see hand-picked destinations and photos.</p>
+    </section>
+
+    <section class="results-section section-wrap" id="recommendations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TRAVEL INSPIRATION</p>
+          <h2>Recommended destinations</h2>
+        </div>
+        <p id="resultMessage" class="result-message" aria-live="polite">Choose a search term to explore destinations.</p>
+      </div>
+      <div id="resultsGrid" class="results-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Wanderlust Travel. Explore responsibly.</p>
+  </footer>
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
